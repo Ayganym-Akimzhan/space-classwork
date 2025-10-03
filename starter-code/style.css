@@ -1,0 +1,94 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+.background {
+  position: relative;
+  z-index: 1;
+}
+.page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  z-index: 2;
+  color: white;
+  gap: 130px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.medium {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+.main-text {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+}
+.top {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 400px;
+}
+
+.top-text:hover {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.719);
+  padding-bottom: 20px;
+}
+
+.top-right {
+  background-color: rgba(255, 255, 255, 0.269);
+  width: 650px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+.medium {
+  display: flex;
+  gap: 250px;
+}
+.medium-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-text {
+  line-height: 30px;
+  width: 370px;
+}
+.gray {
+  color: gainsboro;
+  font-family: sans-serif;
+}
+.name {
+  font-size: 80px;
+}
+button {
+  border-radius: 50%;
+  background-color: white;
+  color: rgb(25, 25, 102);
+  width: 210px;
+  height: 210px;
+  font-size: 25px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  border: none;
+  transition: 1s;
+}
+button:hover {
+  background-color: rgb(36, 36, 72);
+  color: white;
+  width: 170px;
+  height: 170px;
+}
+span:hover {
+  filter: brightness(80%);
+}
